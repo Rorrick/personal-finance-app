@@ -17,9 +17,6 @@ A clean and interactive web application to help users track their income, expens
 
 ## 🖼️ Preview
 
-![App Preview](https://Rorrick.github.io/personal-finance-app/assets/preview.png)  
-_(Add a screenshot of your app here if hosted)_
-
 ## 🚀 Live Demo
 
 Hosted on GitHub Pages:  
